@@ -1,10 +1,8 @@
 # Aerospace Python Projects 🚀
 
-A collection of Python scripts, computational tools, and engineering simulations developed for aerospace applications.
+This repository contains a collection of python scripts developed through university coursework in AOE 4414: Computer-Aided Space Mission Analysis, with an emphasis on coordinate transformations, satellite geometry, and spacecraft systems.
 
-This repository contains projects developed through university coursework in AOE 4414: Computer-Aided Space Mission Analysis, with an emphasis on coordinate transformations, satellite geometry, and spacecraft systems.
-
-The goal of this repository is to develop practical computational tools for aerospace engineering problems while documenting the mathematical principles and methods behind each implementation.
+The goal of this repository is to showcase the developed scripts and document the mathematical principles and methods behind each implementation.
 
 ---
 
@@ -43,7 +41,7 @@ Computational tools for satellite viewing geometry and Earth observation applica
 
 ### 3. Satellite Power Systems
 
-**[Satellite Power Simulation](./satellite-power/)**
+**[Satellite Power and Computing](./satellite-power-and-computing/)**
 
 Python-based calculations and simulations for spacecraft electrical power systems.
 
@@ -53,13 +51,6 @@ Python-based calculations and simulations for spacecraft electrical power system
 - Battery energy modeling
 
 **Applications:** Spacecraft power budgets and electrical system analysis.
-
----
-
-## 🛠️ Technologies
-
-- **Python** – Engineering calculations and simulations
-- **Matplotlib** – Data visualization
 
 ---
 
